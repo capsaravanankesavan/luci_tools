@@ -1,0 +1,49 @@
+curl --location 'https://nightly.intouch.capillarytech.com/v2/coupon/series' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Basic a2FyXzE6MjAyY2I5NjJhYzU5MDc1Yjk2NGIwNzE1MmQyMzRiNzA=' \
+--data '{
+    "CouponSeriesV2": {
+        "description": "MASAN TEST {{expiryDate}}-{{now}}",
+        "discountCode": "2025-12-12-1810",
+        "seriesCode" : "{{expiryDate}}-{{now}}",
+        "validTillDate": "{{expiryDate}}T00:00:00+05:30",
+        "expiryStrategyValue": 1,
+        "maxCreate": -1,
+        "maxRedeem": -1,
+        "anyUser": true,
+        "sameUserMultipleRedeem": false,
+        "isReferralExistingUsersAllowed": false,
+        "isMultipleUseAllowed": false,
+        "isValidWithDiscountedItem": true,
+        "smsTemplate": "Hi {{first_name}} {{last_name}} your voucher code {{voucher}}is valid {{valid_days_from_create}}. {{fullname}} {{offer_name}}",
+        "isSMSDisabled": false,
+        "info": "Evil coupon",
+        "isMultipleVouchersPerUserAllowed": true,
+        "doNotResendExistingVoucher": true,
+        "mutualExclusiveSeriesIds": "[]",
+        "maxVouchersPerUser": 11,
+        
+        "discountValue": 500,
+        "redemptionRange": "{\"dom\" : [1], \"dow\": [1], \"hours\": [1]}",
+        "minBillAmount": 100,
+        "maxBillAmount": 20000,
+        "maxRedemptionsInSeriesPerUser": 122,
+        "minDaysBetweenRedemption": 962,
+        "redemptionValidFrom": "2023-02-20T00:00:00+05:30",
+        "productInfo": [],
+        "targetUserDetails": {
+            "validMaxUserTransactionLimit": 1,
+            "validUserRegistrationStartTime": 0,
+            "validUserRegistrationEndTime": 10000
+        },
+        "redemptionValidAfterDays": 22,
+        "alphaNumeric": true,
+        "randomCodeLength": 10,
+        "resendMessageEnabled": true,
+        "clientHandlingType": "DISC_CODE",
+        
+        "expiryStrategyType": "SERIES_EXPIRY",
+        "discountType": "ABS",
+        "redemptionPerCouponMaxLimit": 1
+    }
+}'

@@ -1,0 +1,6 @@
+{
+    "seriesId": {{seriesId}},
+    "customer": {
+        "mobile": "{{mobile}}"
+    }
+}

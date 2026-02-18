@@ -1,0 +1,45 @@
+{
+    "CouponSeriesV2": {
+        "description": "MASAN TEST-{{now}}",
+        "discountCode": "MASAN-{{now}}",
+        "seriesCode" : "MASAN-{{now}}",
+        "validTillDate": "{{expiryDate}}T00:00:00+05:30",
+        "expiryStrategyValue": 1,
+        "maxCreate": -1,
+        "maxRedeem": -1,
+        "anyUser": false,
+        "sameUserMultipleRedeem": false,
+        "isReferralExistingUsersAllowed": false,
+        "isMultipleUseAllowed": false,
+        "isValidWithDiscountedItem": true,
+        "smsTemplate": "Hi {{first_name}} {{last_name}} your voucher code {{voucher}}is valid {{valid_days_from_create}}. {{fullname}} {{offer_name}}",
+        "isSMSDisabled": false,
+        "info": "Evil coupon",
+        "isMultipleVouchersPerUserAllowed": true,
+        "doNotResendExistingVoucher": true,
+        "mutualExclusiveSeriesIds": "[]",
+        "maxVouchersPerUser": 11,
+        
+        "discountValue": 500,
+        "redemptionRange": "{\"dom\" : [1], \"dow\": [1], \"hours\": [1]}",
+        "minBillAmount": 100,
+        "maxBillAmount": 20000,
+        "maxRedemptionsInSeriesPerUser": 122,
+        "minDaysBetweenRedemption": 962,
+        "redemptionValidFrom": "2023-02-20T00:00:00+05:30",
+        "productInfo": [],
+        "targetUserDetails": {
+            "validMaxUserTransactionLimit": 1,
+            "validUserRegistrationStartTime": 0,
+            "validUserRegistrationEndTime": 10000
+        },
+        "redemptionValidAfterDays": 22,
+        "alphaNumeric": true,
+        "randomCodeLength": 10,
+        "resendMessageEnabled": true,
+        "clientHandlingType": "DISC_CODE",
+        
+        "expiryStrategyType": "SERIES_EXPIRY",
+        "discountType": "ABS"
+    }
+}

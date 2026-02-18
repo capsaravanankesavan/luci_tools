@@ -1,0 +1,9 @@
+curl --location 'https://crm-nightly-new.cc.capillarytech.com/v2/coupon/issue?format=json' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Basic a2FyXzE6MjAyY2I5NjJhYzU5MDc1Yjk2NGIwNzE1MmQyMzRiNzA=' \
+--data '{
+    "seriesId": {{seriesId}},
+    "customer": {
+        "mobile": "{{mobile}}"
+    }
+}'

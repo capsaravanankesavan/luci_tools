@@ -1,0 +1,47 @@
+curl --location 'https://nightly.intouch.capillarytech.com/v2/customers' \
+--header 'Content-Type: application/json' \
+--header 'Accept: application/json' \
+--header 'Authorization: Basic a2FyXzE6MjAyY2I5NjJhYzU5MDc1Yjk2NGIwNzE1MmQyMzRiNzA=' \
+--data-raw '{
+    "profiles": [
+        {
+            "firstName": "F 9740400008",
+            "lastName": "L 9740400008",
+            "identifiers": [
+                {
+                    "type": "mobile",
+                    "value": "9740400008"
+                },
+                {
+                    "type": "email",
+                    "value": "9740400008@captest.com"
+                }
+            ],
+            "commChannels": [
+                {
+                    "type": "mobile",
+                    "value": "9740400008",
+                    "primary": "true",
+                    "verified": "true",
+                    "meta": {
+                        "residence": "true"
+                    }
+                },
+                {
+                    "type": "email",
+                    "value": "9740400008@captest.com",
+                    "primary": "true",
+                    "verified": "true",
+                    "meta": {
+                        "residence": "true"
+                    }
+                }
+            ],
+            "fields": {},
+            "source": "INSTORE"
+        }
+    ],
+    "extendedFields": {},
+    "loyaltyProgramEnrollments": [],
+    "referralCode": ""
+}'

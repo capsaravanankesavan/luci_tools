@@ -1,0 +1,4 @@
+for i in {1..50}; do echo "=== Run $i/50 ===" && ./create_and_issue.sh; done
+
+for i in {1..100}; do echo "=== Run $i/10 ===" && ./get_coupons_v2.sh; done
+

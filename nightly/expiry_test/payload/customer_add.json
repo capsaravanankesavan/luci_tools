@@ -1,0 +1,43 @@
+{
+    "profiles": [
+        {
+            "firstName": "F {{mobile}}",
+            "lastName": "L {{mobile}}",
+            "identifiers": [
+                {
+                    "type": "mobile",
+                    "value": "{{mobile}}"
+                },
+                {
+                    "type": "email",
+                    "value": "{{mobile}}@captest.com"
+                }
+            ],
+            "commChannels": [
+                {
+                    "type": "mobile",
+                    "value": "{{mobile}}",
+                    "primary": "true",
+                    "verified": "true",
+                    "meta": {
+                        "residence": "true"
+                    }
+                },
+                {
+                    "type": "email",
+                    "value": "{{mobile}}@captest.com",
+                    "primary": "true",
+                    "verified": "true",
+                    "meta": {
+                        "residence": "true"
+                    }
+                }
+            ],
+            "fields": {},
+            "source": "INSTORE"
+        }
+    ],
+    "extendedFields": {},
+    "loyaltyProgramEnrollments": [],
+    "referralCode": ""
+}

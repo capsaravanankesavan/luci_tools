@@ -1,0 +1,5 @@
+{
+    "Content-Type": "application/json",
+    "Authorization": "{{basicAuth}}",
+    "User-Agent": "sara-masan-test"
+}
